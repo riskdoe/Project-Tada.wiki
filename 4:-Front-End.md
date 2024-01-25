@@ -123,6 +123,9 @@ if you need to pause entrys click the pause button. this will toggle between run
 
 if you need to pull a user from the list select "pull". it will pull someone at random and show their name, if they are subbed and if they follow. you can then click "announce" to inform them they won or click "remove" to remove them from the list
 
+![brave_9O6JHFaHw6](https://github.com/riskdoe/Project-Tada/assets/91177665/6ecff0bf-84c8-4a30-b6df-9e04aa65316b)
+
+
 click "stop" to end the give away and reset for next give away
 
 
