@@ -14,7 +14,9 @@ it will also attempt to gain auth for you account so it can run
 
 a list of all the functions it requires will be shown. if you agree click accept. if not you will not be able to use the bot. the bot does not connect back to me in anyway and will not attempt to give me any data.
 
-once you have completed auth it will say "thank you for completing auth" and create a `oauth.json` file. This is also not encrypted and contains the auth token for the bot. DO NOT SHARE THIS OR YOUR ACCOUNT COULD BE STOLEN. YOU HAVE BEEN WARNED.
+once you have completed auth it will say "thank you for completing auth" and create a `oauth.json` file. This is also not encrypted and contains the auth token for the bot. 
+
+<span style="font-size:larger;">**DO NOT SHARE THIS OR YOUR ACCOUNT COULD BE STOLEN. YOU HAVE BEEN WARNED.**</span>
 
 At this point the terminal will simply say 
 
