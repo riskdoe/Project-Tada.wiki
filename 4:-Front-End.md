@@ -132,5 +132,7 @@ click "stop" to end the give away and reset for next give away
 # next up
 
 learn other functions of the bot
+https://github.com/riskdoe/Project-Tada/wiki/5:-ChatBot-functions
 
 learn how to edit minigames
+https://github.com/riskdoe/Project-Tada/wiki/6:-Minigame-settings
