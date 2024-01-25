@@ -48,4 +48,5 @@ I do not own a mac so i can not test this sorry
 
 # next step
 set up and edit the config file
+https://github.com/riskdoe/Project-Tada/wiki/2:-Config
 
