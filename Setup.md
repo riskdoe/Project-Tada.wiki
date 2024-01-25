@@ -46,6 +46,6 @@ if your a linux user you should know how to use this.
 I do not own a mac so i can not test this sorry
 
 
-### next step
+# next step
 set up and edit the config file
 
