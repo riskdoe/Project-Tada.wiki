@@ -34,9 +34,12 @@ after a little bit of setting up a webpage will load at the address shown in the
 # next steps.
 
 Learn the Front end controls
+https://github.com/riskdoe/Project-Tada/wiki/4:-Front-End
 
 Learn the bot functions
+https://github.com/riskdoe/Project-Tada/wiki/5:-ChatBot-functions
 
 Learn how to customize the minigame's
+https://github.com/riskdoe/Project-Tada/wiki/6:-Minigame-settings
 
 
