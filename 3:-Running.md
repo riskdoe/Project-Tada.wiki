@@ -24,7 +24,7 @@ At this point the terminal will simply say
 
 this means it is setting up. 
 
-if you took too long to accept auth you might need to restart the application and accept auth faster. (todo, make it wait for auth to complete)
+if you took too long to accept auth it will time out the application and you will need to close the terminal and start again
 
 after a little bit of setting up a webpage will load at the address shown in the terminal. this is the front end for the bot. it is now running
 
